@@ -1,0 +1,8 @@
+{
+  "name": "Maieverything-แปลงลิงค์",
+  "description": "เว็บแปลงวิดีโอและภาพเป็นลิงค์พร้อมแชร์ ในธีมอวกาศสีม่วง พร้อมระบบนับจำนวนผู้แปลงแบบเรียลไทม์",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
